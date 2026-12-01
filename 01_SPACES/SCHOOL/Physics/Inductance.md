@@ -115,6 +115,7 @@ $$ q(t) = A e^{-(R/2L)t}\cos(\omega' t + \phi) \qquad \omega' = \sqrt{\frac{1}{L
 - **Overdamped** ($R^2 > 4L/C$): slowly creeps back to zero with no oscillation.
 
 ### Related
+- [[AC Circuits]]
 - [[Faraday-Lenz Law]]
 - [[Sources of Magnetic Field]]
 - [[Magnetic Field and Magnetic Forces]]

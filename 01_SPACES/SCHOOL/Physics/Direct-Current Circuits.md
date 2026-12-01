@@ -93,6 +93,7 @@ Household wiring is a real-world parallel circuit:
 - **Fuses** and **circuit breakers** are placed in **series** with the line and cut the circuit if the current gets dangerously high, which prevents the wires from overheating.
 
 ### Related
+- [[AC Circuits]]
 - [[Current, Resistance, and Electromotive Force]]
 - [[Capacitors]]
 - [[Capacitance and Dielectrics]]
