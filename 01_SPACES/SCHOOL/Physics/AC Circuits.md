@@ -111,6 +111,7 @@ $$ V_1 I_1 = V_2 I_2 \quad \Rightarrow \quad \frac{I_2}{I_1} = \frac{N_1}{N_2} $
 *(Note: Transformers **do not work on DC**. A steady DC current creates a constant magnetic flux with $\frac{d\Phi_B}{dt} = 0$, inducing zero voltage in the secondary coil.)*
 
 ### Related
+- [[Electromagnetic Waves]]
 - [[Direct-Current Circuits]]
 - [[Inductance]]
 - [[Faraday-Lenz Law]]

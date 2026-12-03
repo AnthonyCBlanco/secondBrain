@@ -98,6 +98,7 @@ When a solid piece of metal moves through a magnetic field (or a magnet moves pa
 - Eddy currents also dissipate energy as heat ($I^2R$), which is how **induction stoves** heat up metal pots without a flame. To *prevent* wasted heat in transformers and motors, iron cores are built from thin insulated sheets (**laminations**) that block large eddy-current loops.
 
 ### Related
+- [[Electromagnetic Waves]]
 - [[AC Circuits]]
 - [[Inductance]]
 - [[Magnetic Field and Magnetic Forces]]
