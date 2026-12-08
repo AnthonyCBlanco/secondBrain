@@ -121,4 +121,4 @@ $$ V_1 I_1 = V_2 I_2 \quad \Rightarrow \quad \frac{I_2}{I_1} = \frac{N_1}{N_2} $
 - [[Conservation of Energy]]
 - [[Vectors In Physics]]
 
-#physics #electromagnetism #circuits
+#physics #electromagnetism #circuits #fall2026

@@ -37,4 +37,4 @@ $$ C = \kappa C_0 $$
 - [[Electric Fields]]
 - [[Dipole Moment]]
 
-#physics #electromagnetism #circuits
+#physics #electromagnetism #circuits #fall2026

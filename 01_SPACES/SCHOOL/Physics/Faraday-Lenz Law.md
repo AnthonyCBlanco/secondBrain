@@ -114,4 +114,4 @@ When a solid piece of metal moves through a magnetic field (or a magnet moves pa
 - [[Conservative Vector Fields]]
 - [[Thursday November 2nd|Chapter 29 Lecture Notes]]
 
-#physics #electromagnetism #magnetism
+#physics #electromagnetism #magnetism #fall2026

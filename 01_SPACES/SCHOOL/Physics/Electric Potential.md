@@ -43,4 +43,4 @@ An **Equipotential Surface** is a topographical map of the electric field. It is
 - [[Line Integrals]]
 - [[Gradient Vector]]
 
-#physics #electromagnetism
+#physics #electromagnetism #fall2026

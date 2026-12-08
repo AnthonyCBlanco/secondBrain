@@ -44,4 +44,4 @@ One of the most famous applications of Gauss's Law is proving how conductors beh
 - [[Surface Integrals]]
 - [[The Divergence Theorem]]
 
-#physics #electromagnetism
+#physics #electromagnetism #fall2026

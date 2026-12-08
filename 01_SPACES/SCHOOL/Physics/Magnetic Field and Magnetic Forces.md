@@ -106,4 +106,4 @@ When a current flows through a conductor sitting in a magnetic field, the magnet
 - [[Vectors In Physics]]
 - [[Current, Resistance, and Electromotive Force]]
 
-#physics #electromagnetism #magnetism
+#physics #electromagnetism #magnetism #fall2026

@@ -75,4 +75,4 @@ $$ P_{\text{delivered}} = \mathcal{E}I - I^2 r $$
 - [[Capacitors]]
 - [[Work and Energy]]
 
-#physics #electromagnetism #circuits
+#physics #electromagnetism #circuits #fall2026

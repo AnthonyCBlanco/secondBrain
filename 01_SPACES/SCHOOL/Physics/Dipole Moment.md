@@ -39,4 +39,4 @@ If you are far away from a dipole ($r \gg d$), the positive and negative charges
 - [[Electric Fields]]
 - [[Coulomb's Law]]
 
-#physics #electromagnetism #chemistry
+#physics #electromagnetism #chemistry #fall2026

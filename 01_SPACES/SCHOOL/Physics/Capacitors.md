@@ -70,4 +70,4 @@ $$ u = \frac{U}{\text{Volume}} = \frac{1}{2}\varepsilon_0 E^2 $$
 - [[Gauss's Law]]
 - [[Coulomb's Law]]
 
-#physics #electromagnetism #circuits
+#physics #electromagnetism #circuits #fall2026

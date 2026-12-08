@@ -3,6 +3,7 @@
 
 ## 📅 Semesters
 - [[SUMMER 2026]]
+- [[FALL 2026]]
 
 ## 📚 Subjects
 - [[Math MOC]]

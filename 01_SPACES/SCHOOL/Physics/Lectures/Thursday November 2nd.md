@@ -9,6 +9,7 @@ aliases:
 tags:
   - physics/electromagnetism
   - physics/maxwell-equations
+  - fall2026
 ---
 
 # Chapter 29: Faraday-Lenz Law, Eddy Currents, and Maxwell's Equations

@@ -111,4 +111,4 @@ $$ \oint \vec{B}\cdot d\vec{l} = \mu_0 \left( i_C + \varepsilon_0 \frac{d\Phi_E}
 - [[Capacitance and Dielectrics]]
 - [[Current, Resistance, and Electromotive Force]]
 
-#physics #electromagnetism #magnetism
+#physics #electromagnetism #magnetism #fall2026

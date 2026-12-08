@@ -100,4 +100,4 @@ Household wiring is a real-world parallel circuit:
 - [[Electric Potential]]
 - [[Conservation of Energy]]
 
-#physics #electromagnetism #circuits
+#physics #electromagnetism #circuits #fall2026

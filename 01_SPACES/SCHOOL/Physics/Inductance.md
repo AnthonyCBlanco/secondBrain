@@ -124,4 +124,4 @@ $$ q(t) = A e^{-(R/2L)t}\cos(\omega' t + \phi) \qquad \omega' = \sqrt{\frac{1}{L
 - [[Capacitance and Dielectrics]]
 - [[Oscillatory Motion]]
 
-#physics #electromagnetism #circuits #magnetism
+#physics #electromagnetism #circuits #magnetism #fall2026
