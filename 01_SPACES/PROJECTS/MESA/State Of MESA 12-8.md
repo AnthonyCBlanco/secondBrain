@@ -56,3 +56,68 @@
 - **If they say they are working on it:** Ask for the exact date students will receive the update in writing.
     
 - **If they say time is running out:** Push for concrete dates on Spring vouchers, the UCR trip, and the Stat Card before adjourning.
+
+
+
+
+### Program Structure & Funding
+
+- **STEM-MESA Center vs. MESA Program:** The STEM-MESA Center provides general tutoring, event space, and food/drinks via college general funds. The MESA Program specifically serves first-generation, financially eligible students in calculus-based majors (including biology or chemistry majors on a pre-med track, provided pre-med is not their declared major; nursing and allied health are excluded).
+    
+- **Budget Constraints:** The MESA grant is $280,000 per college regardless of enrollment size. Most of the budget funds tutors, embedded tutors, counselors, and administrative support. MESA grant funds cannot be used for food.
+    
+- **External Grants:** Federal funding cuts have eliminated several HSI, BSI, and TRIO grant opportunities. SBVC plans to reapply in March for a $2 million STEM grant (which allocates 50% of funds directly to student unmet financial need).
+    
+
+### Communication & Program Accountability
+
+- **Dedicated MESA Canvas Shell:** Starting in Spring, MESA will have its own Canvas shell separate from the general STEM shell. It will house meeting agendas, meeting notes, surveys, and a centralized calendar populated before the semester begins.
+    
+- **Advance Notice Commitments:** Leadership agreed to give students at least **1 month** advance notice for field trips and **2 months** notice for conferences.
+    
+- **Engagement Tracking:** Canvas will track MESA participation requirements (similar to an assignment checklist). Proposed Spring expectations include attending at least **2 MESA meetings per semester** (scheduled across varied days, including Saturdays) and completing a **CV and personal statement** within one year to apply for at least one internship, fellowship, or undergraduate research program.
+    
+- **Direct Access to Director:** Dan Mayo is moving his office in Spring to the corner "glass hut" inside the center to improve accessibility. He will continue "Donuts with Dan" every other week and plans to introduce a monthly "Lunch with Dan" raffle for students who submit feedback.
+    
+
+### Academic & Student Support Services
+
+- **Book Vouchers & Lending Libraries:** Active MESA students will receive $200 book vouchers in Spring (issued via purchase order so they are ready the first week of class without affecting financial aid). MESA is also launching a semester-long **lending laptop library** and **lending book library** managed through MESA counselors.
+    
+- **Spring Math Initiatives:** Dean Lorrie Burnham outlined three upcoming math department changes for Precalculus and Calculus:
+    
+    1. A two-week pre-semester boot camp.
+        
+    2. Real-time remediation for students who fail their first exam, allowing them to retest.
+        
+    3. Petition-only math sections to keep MESA students together as a cohort.
+        
+- **Embedded Tutoring:** Embedded tutors were reintroduced this semester, though usage remains at each instructor's discretion.
+    
+
+### Workshops, Trips & Research Partnerships
+
+- **UCR Field Trip Postponed:** The UCR trip scheduled for this Friday was postponed to early Spring due to low sign-ups. Moving it allows MESA to book a bus and arrange specific chemistry and engineering lab tours rather than a general campus tour.
+    
+- **Workshop Expansion:** High-attendance faculty workshops (such as Dr. David Martin's MATLAB session) will return in Spring. Students requested adding:
+    
+    - Vendor-issued skill certifications (e.g., MATLAB, Esri, Microsoft).
+        
+    - Workshops focused on communicating effectively with professors.
+        
+    - Guided sessions to review and apply to curated lists of major-specific Research Experiences for Undergraduates (REUs).
+        
+- **Local Industry & University Partnerships:** Students recommended inviting university engineering transfer advisors (such as UCR's Bourns College of Engineering) and local STEM employers (e.g., Sorenson, Union Pacific) to campus, as well as modeling paid summer research partnerships with UCR and CSUSB after Crafton Hills College.
+    
+- **Campus & High School Outreach:** MESA will conduct targeted classroom visits in Precalculus and Calculus courses at the start of Spring to increase visibility among Black, Hispanic, and female STEM students, alongside ongoing dual-enrollment and outreach efforts at local high schools (including Eisenhower High School).
+    
+
+### Action Items & Upcoming Dates
+
+|**Owner**|**Action Item**|**Timeline**|
+|---|---|---|
+|**Dan Mayo**|Update Canvas to clarify that this Friday's UCR trip is postponed to Spring.|Immediate|
+|**Dan Mayo**|Distribute meeting notes and launch Canvas/QR surveys for Spring workshop topics, workshop times, and preferred university visits.|Before Dec. 18|
+|**Dan Mayo**|Host online open office hours for student feedback and CV/resume reviews.|Monday & Tuesday after finals week|
+|**MESA Team**|Hold next MESA student meeting (includes feedback forms and end-of-semester gathering).|**December 18, 1:00–3:00 PM**|
+|**Dan Mayo**|Submit purchase orders for Spring $200 book vouchers and finalize the Spring Canvas event calendar.|Before Spring semester starts|
